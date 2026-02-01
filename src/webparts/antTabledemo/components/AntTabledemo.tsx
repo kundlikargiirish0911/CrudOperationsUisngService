@@ -109,7 +109,7 @@ const AntTabledemo: React.FC<IAntTabledemoProps> = (Props) => {
       tableRows.push([item.Title, item.field_1, item.field_2, item.field_3, item.field_5]);
     });
     autoTable(doc, {
-      head: [["Name", "Email Address", "Age", "Admin", "City"]],
+      head: [["EID", "FullName", "Designation", "Department", "Gender"]],
       body: tableRows,
       startY: 20
     });
