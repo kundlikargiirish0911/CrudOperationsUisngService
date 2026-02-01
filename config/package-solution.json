@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "functioncomponentdemo-client-side-solution",
+    "id": "7f43dfd1-8fde-40b1-b134-cef2cb658a19",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "functioncomponentdemo description"
+      },
+      "longDescription": {
+        "default": "functioncomponentdemo description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "functioncomponentdemo Feature",
+        "description": "The feature that activates elements of the functioncomponentdemo solution.",
+        "id": "abbf5f92-8741-41f3-9eb5-be0d3e59597c",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/functioncomponentdemo.sppkg"
+  }
+}

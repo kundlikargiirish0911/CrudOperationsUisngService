@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "myfirstfunctioncmp-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/myfirstfunctioncmp/MyfirstfunctioncmpWebPart.js",
+          "manifest": "./src/webparts/myfirstfunctioncmp/MyfirstfunctioncmpWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MyfirstfunctioncmpWebPartStrings": "lib/webparts/myfirstfunctioncmp/loc/{locale}.js"
+  }
+}
