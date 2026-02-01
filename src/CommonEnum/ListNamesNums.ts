@@ -1,3 +1,4 @@
 export enum EnumListNames{
-    DemoList="SPfxTraining"    
+    DemoList="SPfxTraining",
+    EmpData="EmployeeSampleData"
 }

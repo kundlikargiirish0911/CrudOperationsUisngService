@@ -1,0 +1,42 @@
+🚀 Git Quick Start in VS Code
+1. Initialize Git
+Open VS Code terminal (Ctrl + ~):
+
+bash
+cd path/to/your/project
+git init
+Creates a hidden .git folder to track changes.
+
+2. Configure Git (first time only)
+bash
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+3. Check Status
+bash
+git status
+Shows untracked or modified files.
+
+4. Stage Files
+Add all files:
+
+bash
+git add .
+Add specific file:
+
+bash
+git add filename.ext
+5. Commit Changes
+bash
+git commit -m "Initial commit"
+6. Connect to GitHub (optional)
+Create a repo on GitHub, then link it:
+
+bash
+git remote add origin https://github.com/username/repo-name.git
+git push -u origin main
+(Replace main with master if needed.)
+
+7. Verify Commits
+bash
+git log
+Shows commit history.

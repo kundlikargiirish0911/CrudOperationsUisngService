@@ -9,10 +9,19 @@
           "manifest": "./src/webparts/myfirstfunctioncmp/MyfirstfunctioncmpWebPart.manifest.json"
         }
       ]
+    },
+    "ant-tabledemo-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/antTabledemo/AntTabledemoWebPart.js",
+          "manifest": "./src/webparts/antTabledemo/AntTabledemoWebPart.manifest.json"
+        }
+      ]
     }
   },
   "externals": {},
   "localizedResources": {
-    "MyfirstfunctioncmpWebPartStrings": "lib/webparts/myfirstfunctioncmp/loc/{locale}.js"
+    "MyfirstfunctioncmpWebPartStrings": "lib/webparts/myfirstfunctioncmp/loc/{locale}.js",
+    "AntTabledemoWebPartStrings": "lib/webparts/antTabledemo/loc/{locale}.js"
   }
 }
